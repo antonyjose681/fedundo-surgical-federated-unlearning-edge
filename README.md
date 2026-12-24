@@ -1,6 +1,6 @@
 # FedUndo: Surgical Backdoor Localization, Selective Unlearning & Restoration
 
-**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681) · [Portfolio](https://antonyjose681.github.io))  
+**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681))  
 **Target Platform:** 3× NVIDIA Jetson Orin Nano (CUDA 12.6) + 2× Vicharak AXON RK3588 (ARM NEON)  
 **Presentation Theme:** Precision Deep Plum & Bronze Gold *(12-Slide Technical Architecture & Evaluation Case Study)*
 
